@@ -1,0 +1,24 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    color: aliceblue;
+    background-color: #1c1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+img{
+    height: 450px;
+    object-fit: cover;
+    border-radius: 1rem;
+
+}
+h1{
+    margin: 2rem;
+}
